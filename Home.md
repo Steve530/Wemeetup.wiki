@@ -5,4 +5,3 @@ Welcome to the wemeetup wiki!
 
 [Schema](schema)
 
-[Sample State](sample state)
