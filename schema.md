@@ -1,5 +1,5 @@
 # Database Schema
-## users
+## `users`
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -11,7 +11,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## groups
+## `groups`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
@@ -19,7 +19,7 @@
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
-## follows
+## `follows`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
