@@ -5,5 +5,5 @@ Welcome to the wemeetup wiki!
 
 [Schema](schema)
 
-[sample state](sample state)
+[sample state](https://github.com/Steve530/Wemeetup/wiki/sample-state)
 
