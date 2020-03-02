@@ -12,4 +12,3 @@ Welcome to the wemeetup wiki!
 + [Backend routes](backend-routes)
 
 
-[Sample State](https://github.com/Steve530/Wemeetup/wiki/sample-state)
