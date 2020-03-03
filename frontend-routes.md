@@ -14,7 +14,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/feed`
++ `/related-group`
   + `GroupIndex`
     + `GroupIndexItem`
 + `/users/:userId`
