@@ -11,9 +11,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-+ index on username, unique: true
-+ index on email, unique: true
-+ index on session_token, unique: true
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
 
 ## `groups`
 | column name   | data type | details                        |
@@ -22,7 +22,7 @@
 | group_name    | string    | not null, unique               |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
-+ index on group_name, unique: true
++ index on `group_name, unique: true`
 
 ## `follows`
 | column name | data type | details                        |
