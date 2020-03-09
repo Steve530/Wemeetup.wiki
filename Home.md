@@ -3,7 +3,7 @@ Welcome to the wemeetup wiki!
 
 # Wemeetup Design Documents
 
-[Wemeetup Live]()
+[Wemeetup Live](https://myhobbits.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
